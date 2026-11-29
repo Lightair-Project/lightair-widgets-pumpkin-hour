@@ -1,0 +1,60 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Tag",
+  "value": "Halloween night",
+  "group": "Countdown"
+ },
+ "date": {
+  "type": "text",
+  "label": "Counts down to (YYYY-MM-DD HH:MM, blank: next 31 October, 6 PM)",
+  "value": "",
+  "group": "Countdown"
+ },
+ "doneText": {
+  "type": "text",
+  "label": "When it arrives",
+  "value": "Happy Halloween!",
+  "group": "Countdown"
+ },
+ "spooky": {
+  "type": "dropdown",
+  "label": "Spooky level",
+  "value": "cute",
+  "options": {
+   "cute": "Cute",
+   "eerie": "Eerie"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FF8A1F",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 95,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

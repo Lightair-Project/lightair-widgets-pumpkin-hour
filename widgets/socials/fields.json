@@ -1,0 +1,62 @@
+{
+ "handles": {
+  "type": "textfield",
+  "label": "Handles (one per line)",
+  "value": "bramble.example/boo\n@bramble.boo\nbramble.example/live",
+  "group": "Socials"
+ },
+ "label": {
+  "type": "text",
+  "label": "Tag",
+  "value": "Find me",
+  "group": "Socials"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Socials"
+ },
+ "spooky": {
+  "type": "dropdown",
+  "label": "Spooky level",
+  "value": "cute",
+  "options": {
+   "cute": "Cute",
+   "eerie": "Eerie"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FF8A1F",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 95,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "duration": {
+  "type": "number",
+  "label": "Seconds on screen",
+  "value": 7,
+  "min": 2,
+  "max": 60,
+  "group": "Alerts"
+ },
+ "showMessage": {
+  "type": "checkbox",
+  "label": "Show their message",
+  "value": true,
+  "group": "Alerts"
+ },
+ "speak": {
+  "type": "checkbox",
+  "label": "Read paid messages aloud",
+  "value": false,
+  "group": "Alerts"
+ },
+ "volume": {
+  "type": "slider",
+  "label": "Volume",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "group": "Alerts"
+ },
+ "followEnabled": {
+  "type": "checkbox",
+  "label": "Follows",
+  "value": true,
+  "group": "Follows"
+ },
+ "followText": {
+  "type": "text",
+  "label": "Label",
+  "value": "New follower",
+  "group": "Follows"
+ },
+ "followMsg": {
+  "type": "text",
+  "label": "When they say nothing",
+  "value": "Boo! Glad you are here.",
+  "group": "Follows"
+ },
+ "followSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Follows"
+ },
+ "subEnabled": {
+  "type": "checkbox",
+  "label": "Subscriptions",
+  "value": true,
+  "group": "Subscriptions"
+ },
+ "subText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Subscribed",
+  "group": "Subscriptions"
+ },
+ "subMsg": {
+  "type": "text",
+  "label": "When they say nothing",
+  "value": "Treats for the whole patch. Thank you!",
+  "group": "Subscriptions"
+ },
+ "subSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Subscriptions"
+ },
+ "paidEnabled": {
+  "type": "checkbox",
+  "label": "Donations",
+  "value": true,
+  "group": "Donations"
+ },
+ "paidText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Donation",
+  "group": "Donations"
+ },
+ "paidMsg": {
+  "type": "text",
+  "label": "When they say nothing",
+  "value": "Into the candy bucket it goes!",
+  "group": "Donations"
+ },
+ "paidMin": {
+  "type": "number",
+  "label": "At least",
+  "value": 0,
+  "min": 0,
+  "group": "Donations"
+ },
+ "paidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Donations"
+ },
+ "cheerEnabled": {
+  "type": "checkbox",
+  "label": "Cheers",
+  "value": true,
+  "group": "Cheers"
+ },
+ "cheerText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Cheer",
+  "group": "Cheers"
+ },
+ "cheerMsg": {
+  "type": "text",
+  "label": "When they say nothing",
+  "value": "Carving a bigger grin on the pumpkin.",
+  "group": "Cheers"
+ },
+ "cheerMin": {
+  "type": "number",
+  "label": "At least (bits)",
+  "value": 0,
+  "min": 0,
+  "group": "Cheers"
+ },
+ "cheerSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Cheers"
+ },
+ "raidEnabled": {
+  "type": "checkbox",
+  "label": "Raids",
+  "value": true,
+  "group": "Raids"
+ },
+ "raidText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Raid",
+  "group": "Raids"
+ },
+ "raidMsg": {
+  "type": "text",
+  "label": "Message",
+  "value": "A whole street of trick-or-treaters!",
+  "group": "Raids"
+ },
+ "raidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Raids"
+ },
+ "redeemEnabled": {
+  "type": "checkbox",
+  "label": "Channel point redeems",
+  "value": true,
+  "group": "Redeems"
+ },
+ "redeemText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Redeem",
+  "group": "Redeems"
+ },
+ "redeemMsg": {
+  "type": "text",
+  "label": "Message",
+  "value": "Stirring it live. Stand back.",
+  "group": "Redeems"
+ },
+ "redeemSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Redeems"
+ },
+ "spooky": {
+  "type": "dropdown",
+  "label": "Spooky level",
+  "value": "cute",
+  "options": {
+   "cute": "Cute",
+   "eerie": "Eerie"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FF8A1F",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 95,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

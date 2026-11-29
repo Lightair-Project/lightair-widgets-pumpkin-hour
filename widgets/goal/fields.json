@@ -1,0 +1,91 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Candy bucket",
+  "group": "Goal"
+ },
+ "counts": {
+  "type": "dropdown",
+  "label": "Counts",
+  "value": "follow",
+  "options": {
+   "follow": "Follows (a treat each)",
+   "sub": "Subscriptions",
+   "paid": "Donations (money)",
+   "cheer": "Cheers (bits)"
+  },
+  "group": "Goal"
+ },
+ "target": {
+  "type": "number",
+  "label": "Target",
+  "value": 100,
+  "min": 1,
+  "group": "Goal"
+ },
+ "startAt": {
+  "type": "number",
+  "label": "Already have",
+  "value": 0,
+  "min": 0,
+  "group": "Goal"
+ },
+ "note": {
+  "type": "text",
+  "label": "Line under the title (blank: automatic)",
+  "value": "",
+  "group": "Goal"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Count test events",
+  "value": false,
+  "group": "Goal"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset count",
+  "group": "Goal"
+ },
+ "spooky": {
+  "type": "dropdown",
+  "label": "Spooky level",
+  "value": "cute",
+  "options": {
+   "cute": "Cute",
+   "eerie": "Eerie"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FF8A1F",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 95,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

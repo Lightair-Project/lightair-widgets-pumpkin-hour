@@ -1,0 +1,80 @@
+{
+ "showFollow": {
+  "type": "checkbox",
+  "label": "Newest follower",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showSub": {
+  "type": "checkbox",
+  "label": "Newest subscriber",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showTop": {
+  "type": "checkbox",
+  "label": "Top donor",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showCheer": {
+  "type": "checkbox",
+  "label": "Latest cheer",
+  "value": false,
+  "group": "Ticker"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Ticker"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "When nothing yet",
+  "value": "waiting for the first treat",
+  "group": "Ticker"
+ },
+ "spooky": {
+  "type": "dropdown",
+  "label": "Spooky level",
+  "value": "cute",
+  "options": {
+   "cute": "Cute",
+   "eerie": "Eerie"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FF8A1F",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 95,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

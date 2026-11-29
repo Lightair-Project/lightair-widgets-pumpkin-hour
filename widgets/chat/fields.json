@@ -1,0 +1,89 @@
+{
+ "maxMessages": {
+  "type": "slider",
+  "label": "Messages shown",
+  "value": 7,
+  "min": 1,
+  "max": 20,
+  "step": 1,
+  "group": "Chat"
+ },
+ "lifetime": {
+  "type": "number",
+  "label": "Hide after (seconds, 0: never)",
+  "value": 0,
+  "min": 0,
+  "max": 600,
+  "group": "Chat"
+ },
+ "hideCommands": {
+  "type": "checkbox",
+  "label": "Hide commands (!…)",
+  "value": true,
+  "group": "Chat"
+ },
+ "hideUsers": {
+  "type": "text",
+  "label": "Hide these names (bots)",
+  "value": "",
+  "group": "Chat"
+ },
+ "showBadges": {
+  "type": "checkbox",
+  "label": "Role badges",
+  "value": true,
+  "group": "Chat"
+ },
+ "showPlatform": {
+  "type": "checkbox",
+  "label": "Platform icons",
+  "value": true,
+  "group": "Chat"
+ },
+ "ownColours": {
+  "type": "checkbox",
+  "label": "Viewers' own name colours",
+  "value": false,
+  "group": "Chat"
+ },
+ "spooky": {
+  "type": "dropdown",
+  "label": "Spooky level",
+  "value": "cute",
+  "options": {
+   "cute": "Cute",
+   "eerie": "Eerie"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FF8A1F",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 95,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
