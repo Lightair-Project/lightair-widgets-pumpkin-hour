@@ -1,7 +1,7 @@
 {
  "id": "io.github.lightair-project.pumpkin-hour",
  "name": "Pumpkin Hour",
- "version": "1.0.0",
+ "version": "1.0.1",
  "lightair": ">=1.1 <2",
  "licence": "MIT AND Apache-2.0 AND OFL-1.1",
  "author": "Lightair",
